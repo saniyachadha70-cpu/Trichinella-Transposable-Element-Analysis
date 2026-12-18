@@ -184,9 +184,9 @@ Figure_2 = ggplot(
     title = "PCA of LTR 4-mer frequencies",
     x = "PC1",
     y = "PC2")
-
 Figure_2
 
+#save the plot
 ggsave(
   "Output/Figure2_PCA.png",
   plot = Figure_2
